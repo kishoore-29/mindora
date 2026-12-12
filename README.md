@@ -73,4 +73,4 @@ client/  React 19 · Vite · Tailwind 4 · React Router · Axios · Recharts · 
 
 The early-warning engine is **rule-based and statistical, not machine learning**. See `server/src/engine/baseline.js` and the "How Mindora decides" panel in the app.
 
-The previous prototype is preserved on branch `legacy-prototype` and tag `pre-rebuild-backup`.
+The previous prototype is preserved on GitHub: branch `legacy-prototype` and tag `pre-rebuild-backup`.
